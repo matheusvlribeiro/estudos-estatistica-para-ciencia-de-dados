@@ -6,11 +6,14 @@ duvidas
 _material*/
 *.zip
 
-# Dataset (baixar do Kaggle, ver README)
+# Dataset
 Dataset/
 
 # PDFs de exercícios
 */exercicios/*.pdf
+
+# Marcadores de pastas locais
+.gitkeep
 
 # Certificado
 certificate-*.pdf
