@@ -10,6 +10,7 @@ Repositório com meus estudos de Estatística aplicada à Ciência de Dados, em 
 | `02_Medidas_de_Dispersao/` | Variância, desvio padrão, amplitude, quartis, valores extremos |
 | `03_Ferramentas_Graficas/` | Boxplot, histogramas, assimetria e curtose, séries temporais, Z-score |
 | `04_Associacao/` | Tabelas de contingência, correlação, regressão linear |
+| `05_Probabilidade/` | Lei dos grandes números, regras de probabilidade, probabilidade condicional, teorema de Bayes, distribuições |
 
 ## Dados
 
