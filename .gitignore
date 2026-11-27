@@ -1,0 +1,22 @@
+# Anotações pessoais
+annotations.txt
+duvidas
+
+# Material de referência de terceiros
+_material*/
+*.zip
+
+# Dataset (baixar do Kaggle, ver README)
+Dataset/
+
+# PDFs de exercícios
+*/exercicios/*.pdf
+
+# Certificado
+certificate-*.pdf
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pyc
